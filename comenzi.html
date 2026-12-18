@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comenzi Personalizate | ARTÉRIA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">A</span>
+                ARTÉRIA
+            </a>
+            <button class="menu-toggle" aria-label="Meniu">&#9776;</button>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Intro</a></li>
+                    <li><a href="home.html">Acasă</a></li>
+                    <li><a href="despre.html">Despre noi</a></li>
+                    <li><a href="galerie.html">Galerie</a></li>
+                    <li><a href="comenzi.html" class="active">Comenzi</a></li>
+                    <li><a href="ateliere.html">Ateliere</a></li>
+                    <li><a href="artisti.html">Artiști</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">ARTÉRIA Studio</span>
+                <h1>Comenzi Personalizate</h1>
+                <p>Completează formularul de mai jos cu preferințele tale. Echipa noastră va discuta cu tine conceptul, iar un artist va realiza lucrarea special pentru tine.</p>
+            </div>
+
+            <div class="form-card">
+                <form class="interactive-form">
+                    <div class="grid-2">
+                        <div class="form-group">
+                            <label for="nume">Nume și prenume</label>
+                            <input type="text" id="nume" placeholder="Ex: Maria Popa" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="maria@exemplu.ro" required>
+                        </div>
+                    </div>
+                    <div class="grid-2">
+                        <div class="form-group">
+                            <label for="stil">Stil artistic dorit</label>
+                            <select id="stil">
+                                <option>Abstract inspirat din amintiri</option>
+                                <option>Portret pictat manual</option>
+                                <option>Artă minimalistă pentru decor</option>
+                                <option>Peisaj personalizat</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="dimensiune">Dimensiune pânză</label>
+                            <select id="dimensiune">
+                                <option>40 × 50 cm (Mic)</option>
+                                <option>60 × 80 cm (Mediu)</option>
+                                <option>80 × 100 cm (Mare)</option>
+                                <option>Dimensiune personalizată</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="grid-2">
+                        <div class="form-group">
+                            <label for="culori">Culori preferate</label>
+                            <input type="text" id="culori" placeholder="Ex: Mov prună, crem, auriu">
+                        </div>
+                        <div class="form-group">
+                            <label for="buget">Buget estimativ (lei)</label>
+                            <input type="number" id="buget" placeholder="Ex: 500" min="200">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="descriere">Descrierea ideii / poveștii</label>
+                        <textarea id="descriere" rows="4" placeholder="Povestește-ne ce dorești să transmită tabloul..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width:100%;">Trimite Cererea de Comandă</button>
+                    <div class="success-message">✅ Cererea ta a fost înregistrată cu succes! Echipa ARTÉRIA te va contacta în cel mult 24 de ore.</div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>ARTÉRIA</h3>
+                    <p>Artă care conectează oameni. Platformă creativă dedicată tablourilor personalizate, atelierelor interactive și susținerii artiștilor independenți.</p>
+                    <p><em>„Arta începe cu tine.”</em></p>
+                </div>
+                <div>
+                    <h4>Navigare Rapidă</h4>
+                    <ul>
+                        <li><a href="home.html">Acasă</a></li>
+                        <li><a href="galerie.html">Galerie Online</a></li>
+                        <li><a href="comenzi.html">Comenzi Personalizate</a></li>
+                        <li><a href="ateliere.html">Ateliere de Pictură</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>București, România</li>
+                        <li>Email: contact@arteria-art.ro</li>
+                        <li>Telefon: +40 722 000 123</li>
+                        <li>Instagram · Facebook · Pinterest</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ARTÉRIA. Toate drepturile rezervate.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

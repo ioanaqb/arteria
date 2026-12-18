@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie | ARTÉRIA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">A</span>
+                ARTÉRIA
+            </a>
+            <button class="menu-toggle" aria-label="Meniu">&#9776;</button>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Intro</a></li>
+                    <li><a href="home.html">Acasă</a></li>
+                    <li><a href="despre.html">Despre noi</a></li>
+                    <li><a href="galerie.html" class="active">Galerie</a></li>
+                    <li><a href="comenzi.html">Comenzi</a></li>
+                    <li><a href="ateliere.html">Ateliere</a></li>
+                    <li><a href="artisti.html">Artiști</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">ARTÉRIA Gallery</span>
+                <h1>Galerie Online</h1>
+                <p>Descoperă lucrări originale realizate de artiști independenți. Fiecare tablou poartă o poveste unică.</p>
+            </div>
+
+            <section class="finder-box">
+                <h3>🎨 Funcție Interactivă: „Find Your Colors”</h3>
+                <p>Alege preferințele tale artistice și îți recomandăm stilul și tabloul potrivit pentru spațiul tău.</p>
+                <div class="finder-grid">
+                    <div class="form-group">
+                        <label for="paletteSelect">Paletă de culori</label>
+                        <select id="paletteSelect">
+                            <option value="Caldă (Teracotă & Crem)">Caldă (Teracotă & Crem)</option>
+                            <option value="Pastel (Lavandă & Salvie)">Pastel (Lavandă & Salvie)</option>
+                            <option value="Profundă (Mov prună & Auriu)">Profundă (Mov prună & Auriu)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="styleSelect">Stil artistic</label>
+                        <select id="styleSelect">
+                            <option value="abstract">Abstract</option>
+                            <option value="minimalist">Minimalist</option>
+                            <option value="portrete">Portrete</option>
+                            <option value="peisaje">Peisaje</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="themeSelect">Temă</label>
+                        <select id="themeSelect">
+                            <option value="Emoții">Emoții</option>
+                            <option value="Natură">Natură</option>
+                            <option value="Amintiri">Amintiri</option>
+                            <option value="Orașe">Orașe</option>
+                        </select>
+                    </div>
+                </div>
+                <button id="findColorsBtn" class="btn btn-secondary">Găsește-mi recomandarea</button>
+                <div id="finderResult" class="finder-result"></div>
+            </section>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="toate">Toate</button>
+                <button class="filter-btn" data-filter="abstract">Abstracte</button>
+                <button class="filter-btn" data-filter="portrete">Portrete</button>
+                <button class="filter-btn" data-filter="peisaje">Peisaje</button>
+                <button class="filter-btn" data-filter="minimalist">Artă minimalistă</button>
+            </div>
+
+            <div class="grid-3">
+                <div class="card gallery-item" data-category="abstract">
+                    <img src="https://images.unsplash.com/photo-1549887534-1541e9326642?auto=format&fit=crop&w=700&q=80" alt="Armonie în Teracotă">
+                    <div class="card-body">
+                        <h3>Armonie în Teracotă</h3>
+                        <p>Acrilic pe pânză, 60×80 cm · Artist: Elena Popescu</p>
+                        <div class="price-tag">480 lei</div>
+                        <a href="comenzi.html" class="btn btn-primary">Solicită lucrarea</a>
+                    </div>
+                </div>
+                <div class="card gallery-item" data-category="minimalist">
+                    <img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?auto=format&fit=crop&w=700&q=80" alt="Liniște de Dimineață">
+                    <div class="card-body">
+                        <h3>Liniște de Dimineață</h3>
+                        <p>Tehnică mixtă, 50×70 cm · Artist: Andrei Ionescu</p>
+                        <div class="price-tag">390 lei</div>
+                        <a href="comenzi.html" class="btn btn-primary">Solicită lucrarea</a>
+                    </div>
+                </div>
+                <div class="card gallery-item" data-category="portrete">
+                    <img src="https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=700&q=80" alt="Privire Contemporană">
+                    <div class="card-body">
+                        <h3>Privire Contemporană</h3>
+                        <p>Ulei pe pânză, 40×60 cm · Artist: Mara Dumitrescu</p>
+                        <div class="price-tag">550 lei</div>
+                        <a href="comenzi.html" class="btn btn-primary">Solicită lucrarea</a>
+                    </div>
+                </div>
+                <div class="card gallery-item" data-category="peisaje">
+                    <img src="https://images.unsplash.com/photo-1579783928621-7a13d66a62d1?auto=format&fit=crop&w=700&q=80" alt="Apus peste Coline">
+                    <div class="card-body">
+                        <h3>Apus peste Coline</h3>
+                        <p>Acrilic pe pânză, 70×90 cm · Artist: Radu Marinescu</p>
+                        <div class="price-tag">620 lei</div>
+                        <a href="comenzi.html" class="btn btn-primary">Solicită lucrarea</a>
+                    </div>
+                </div>
+                <div class="card gallery-item" data-category="abstract">
+                    <img src="https://images.unsplash.com/photo-1547826039-bfc35e0f1ea8?auto=format&fit=crop&w=700&q=80" alt="Ecouri Cromatice">
+                    <div class="card-body">
+                        <h3>Ecouri Cromatice</h3>
+                        <p>Acrilic și textură, 60×60 cm · Artist: Elena Popescu</p>
+                        <div class="price-tag">450 lei</div>
+                        <a href="comenzi.html" class="btn btn-primary">Solicită lucrarea</a>
+                    </div>
+                </div>
+                <div class="card gallery-item" data-category="minimalist">
+                    <img src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?auto=format&fit=crop&w=700&q=80" alt="Echilibru în Salvie">
+                    <div class="card-body">
+                        <h3>Echilibru în Salvie</h3>
+                        <p>Minimalist modern, 50×50 cm · Artist: Andrei Ionescu</p>
+                        <div class="price-tag">350 lei</div>
+                        <a href="comenzi.html" class="btn btn-primary">Solicită lucrarea</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>ARTÉRIA</h3>
+                    <p>Artă care conectează oameni. Platformă creativă dedicată tablourilor personalizate, atelierelor interactive și susținerii artiștilor independenți.</p>
+                    <p><em>„Arta începe cu tine.”</em></p>
+                </div>
+                <div>
+                    <h4>Navigare Rapidă</h4>
+                    <ul>
+                        <li><a href="home.html">Acasă</a></li>
+                        <li><a href="galerie.html">Galerie Online</a></li>
+                        <li><a href="comenzi.html">Comenzi Personalizate</a></li>
+                        <li><a href="ateliere.html">Ateliere de Pictură</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>București, România</li>
+                        <li>Email: contact@arteria-art.ro</li>
+                        <li>Telefon: +40 722 000 123</li>
+                        <li>Instagram · Facebook · Pinterest</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ARTÉRIA. Toate drepturile rezervate.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

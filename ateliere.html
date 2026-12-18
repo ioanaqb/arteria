@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ateliere | ARTÉRIA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">A</span>
+                ARTÉRIA
+            </a>
+            <button class="menu-toggle" aria-label="Meniu">&#9776;</button>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Intro</a></li>
+                    <li><a href="home.html">Acasă</a></li>
+                    <li><a href="despre.html">Despre noi</a></li>
+                    <li><a href="galerie.html">Galerie</a></li>
+                    <li><a href="comenzi.html">Comenzi</a></li>
+                    <li><a href="ateliere.html" class="active">Ateliere</a></li>
+                    <li><a href="artisti.html">Artiști</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">ARTÉRIA Experience</span>
+                <h1>Ateliere Creative</h1>
+                <p>Nu ai nevoie de experiență în pictură. Primești toate materialele necesare și ești îndrumat pas cu pas de un artist.</p>
+            </div>
+
+            <div class="grid-3" style="margin-bottom:3rem;">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=80" alt="Paint Your Mood">
+                    <div class="card-body">
+                        <h3>„Paint Your Mood”</h3>
+                        <p>Alege o emoție sau o stare și exprim-o liber prin culori și forme abstracte. Toate materialele incluse.</p>
+                        <div class="price-tag">150 lei / participant</div>
+                        <p><strong>Data:</strong> Sâmbătă, 18:00</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=700&q=80" alt="Seară de pictură și socializare">
+                    <div class="card-body">
+                        <h3>Seară de Pictură & Socializare</h3>
+                        <p>O seară relaxantă cu muzică bună, ceai sau vin și pictură ghidată în acrilic pe pânză.</p>
+                        <div class="price-tag">180 lei / participant</div>
+                        <p><strong>Data:</strong> Vineri, 19:00</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=80" alt="Evenimente private">
+                    <div class="card-body">
+                        <h3>Ateliere Corporate & Familii</h3>
+                        <p>Sesiuni private pentru grupuri, aniversări sau echipe de companii care doresc o experiență creativă.</p>
+                        <div class="price-tag">Ofertă personalizată</div>
+                        <p><strong>Data:</strong> La cerere</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-card">
+                <h2 style="text-align:center; margin-bottom:1.2rem;">Înscrie-te la un Atelier</h2>
+                <form class="interactive-form">
+                    <div class="grid-2">
+                        <div class="form-group">
+                            <label for="numeAt">Nume complet</label>
+                            <input type="text" id="numeAt" placeholder="Ex: Alexandru Radu" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="emailAt">Email</label>
+                            <input type="email" id="emailAt" placeholder="alex@exemplu.ro" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="atelierSelect">Alege atelierul</label>
+                        <select id="atelierSelect">
+                            <option>Paint Your Mood – Sâmbătă, 18:00 (150 lei)</option>
+                            <option>Seară de Pictură & Socializare – Vineri, 19:00 (180 lei)</option>
+                            <option>Atelier Privat / Corporate (Ofertă personalizată)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-secondary" style="width:100%;">Rezervă Locul</button>
+                    <div class="success-message">🎉 Rezervarea ta a fost trimisă! Vei primi confirmarea și detaliile locației pe email.</div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>ARTÉRIA</h3>
+                    <p>Artă care conectează oameni. Platformă creativă dedicată tablourilor personalizate, atelierelor interactive și susținerii artiștilor independenți.</p>
+                    <p><em>„Arta începe cu tine.”</em></p>
+                </div>
+                <div>
+                    <h4>Navigare Rapidă</h4>
+                    <ul>
+                        <li><a href="home.html">Acasă</a></li>
+                        <li><a href="galerie.html">Galerie Online</a></li>
+                        <li><a href="comenzi.html">Comenzi Personalizate</a></li>
+                        <li><a href="ateliere.html">Ateliere de Pictură</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>București, România</li>
+                        <li>Email: contact@arteria-art.ro</li>
+                        <li>Telefon: +40 722 000 123</li>
+                        <li>Instagram · Facebook · Pinterest</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ARTÉRIA. Toate drepturile rezervate.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
